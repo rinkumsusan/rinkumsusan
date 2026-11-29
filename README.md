@@ -30,11 +30,7 @@ I'm always excited to learn, collaborate, and turn innovative ideas into impactf
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" />
 </p>
 
-## 🏆 GitHub Achievements
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=rinkumsusan&theme=github_dark&no-frame=true&no-bg=true&margin-w=4" />
-</p>
 
 ## ✍️ Developer Inspiration
 
@@ -42,11 +38,6 @@ I'm always excited to learn, collaborate, and turn innovative ideas into impactf
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 
-## 🚀 Top Contributed Repositories
-
-<p align="center">
-<img src="https://github-contributor-stats.vercel.app/api?username=rinkumsusan&limit=5&theme=github_dark&combine_all_yearly_contributions=true" />
-</p>
 
 ### 👀 Profile Visitors
 
