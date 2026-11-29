@@ -8,7 +8,7 @@ I love building projects, experimenting with new technologies, and continuously 
 I'm always excited to learn, collaborate, and turn innovative ideas into impactful solutions.
 
 
-##🌐 Connect With Me
+## 🌐 Connect With Me
 
 <p align="left">
 <a href="https://linkedin.com/in/rinkum-susan-punnoose" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rinkum-susan-punnoose" height="30" width="40" /></a>
