@@ -1,29 +1,81 @@
-# 💫 About Me:
-Hi, I'm Rinkum Susan Punnoose, a passionate learner who loves turning ideas into meaningful outcomes.<br>I enjoy exploring technology, creativity and problem-solving, and I build projects in Python, machine learning and web development to keep growing.
+👋 Hi, I'm Rinkum Susan Punnoose!
+💫 Turning Ideas into Meaningful Outcomes
 
-🌱 Currently: Learning, growing, and exploring new opportunities.<br>
-🚀 Goals: Improve my skills, explore new technologies, work on meaningful projects, and collaborate with like-minded people.
+I'm a passionate learner and aspiring developer who enjoys exploring the intersection of technology, creativity, and problem-solving.
 
+I love building projects, experimenting with new technologies, and continuously expanding my knowledge in Python, Machine Learning, Artificial Intelligence, and Web Development.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinkum-susan-punnoose)
+I'm always excited to learn, collaborate, and turn innovative ideas into impactful solutions.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+🌱 About Me
+🔭 Currently exploring new technologies and building projects.
+🌱 Continuously learning and improving my technical skills.
+💻 Interested in Python, Machine Learning, AI, and Web Development.
+🧠 Passionate about problem-solving and creative thinking.
+🤝 Open to collaboration, networking, and exciting opportunities.
+🎯 Goal: Build meaningful projects and create a positive impact through technology.
+🌐 Connect With Me
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=rinkumsusan&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<p align="left">
+<a href="https://www.linkedin.com/in/rinkum-susan-punnoose">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rinkumsusan&theme=github_dark&no-frame=false&no-bg=true&margin-w=4)
+💻 Tech Stack & Tools
+👩‍💻 Programming Languages
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+!Python !JavaScript
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rinkumsusan&limit=5&theme=github_dark&combine_all_yearly_contributions=true)
+🌐 Web Development
 
----
-[![](https://komarev.com/ghpvc/?username=rinkumsusan&icon=5&color=0)](https://visitcount.itsvg.in)
+!HTML5 !CSS3 !Flask
+
+🤖 Machine Learning & Data Science
+
+!Keras !Scikit Learn !NumPy !Pandas !Matplotlib
+
+🛠️ Development Tools
+
+!Anaconda
+
+📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.shion.dev/api?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" height="165" />
+<img src="https://streak-stats.demolab.com/?user=rinkumsusan&theme=github_dark&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" />
+</p>
+
+🏆 GitHub Achievements
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=rinkumsusan&theme=github_dark&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+✍️ Developer Inspiration
+
+<p align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</p>
+
+🚀 Top Contributed Repositories
+
+<p align="center">
+<img src="https://github-contributor-stats.vercel.app/api?username=rinkumsusan&limit=5&theme=github_dark&combine_all_yearly_contributions=true" />
+</p>
+
+👀 Profile Visitors
+
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=rinkumsusan&label=Profile%20Views&color=blue&style=for-the-badge" />
+</p>
+
+💜 Thanks for Visiting My Profile!
+
+"Every line of code is another step towards turning an idea into reality."
+
+⭐ Feel free to explore my repositories, connect with me, and let's learn and build something amazing together!
