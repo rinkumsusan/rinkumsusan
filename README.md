@@ -1,76 +1,80 @@
-<h1 align="center">Hi, I'm Rinkum Susan Punnoose 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Python developer & ML enthusiast</b> turning ideas into working projects.<br>
-  I enjoy solving problems, building with data, and learning something new every week.
-</p>
+# Hi, I'm Rinkum Susan Punnoose
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rinkum-susan-punnoose">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=rinkumsusan&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views">
-</p>
+**Learning by building. Curious about technology, creativity and problem-solving.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinkum-susan-punnoose)
+[![GitHub followers](https://img.shields.io/github/followers/rinkumsusan?style=for-the-badge&logo=github&label=Followers&color=1F6FEB&labelColor=0D1117)](https://github.com/rinkumsusan)
+
+</div>
 
 ---
 
-## 🧭 About Me
+## About Me
 
-- 🔭 **Currently:** learning and building hands-on projects in machine learning and web development
-- 🌱 **Exploring:** new technologies, AI/ML techniques, and clean, practical problem-solving
-- 🤝 **Looking for:** opportunities, collaborations, and like-minded people to build with
-- 💬 **Ask me about:** Python, data analysis, Flask, and getting started with ML
+I enjoy learning new things and turning ideas into something that works. Technology draws me in because it rewards both creativity and careful problem-solving, and I like projects where I can do both.
 
-## 🚀 Goals
+My toolkit leans toward Python and its data and machine learning ecosystem, backed by the web basics (HTML, CSS, JavaScript) and Flask for putting things in front of users. I'm building practical experience one project at a time and looking for people to learn and build with.
 
-- Keep sharpening my skills through real projects
-- Explore emerging tech and innovative ideas
-- Contribute to meaningful work and gain practical experience
-- Connect and collaborate with the developer community
+<!-- Optional: add one line about your background (student / role / field) and what you're building toward. -->
 
-## 🛠️ Tech Stack
+## Goals
 
-**Languages & Web**
+- Keep sharpening my skills and fundamentals
+- Explore new technologies and ideas
+- Work on meaningful projects and gain hands-on experience
+- Connect and collaborate with like-minded people
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+## Tech Stack
 
-**Data Science & Machine Learning**
+**Languages**
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 📌 Featured Projects
+**Machine Learning and Data**
 
-<!-- Replace these with your own repos. Pinning them on your profile works too. -->
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-| Project | What it does | Tech |
-|---|---|---|
-| [**Project name**](https://github.com/rinkumsusan/REPO-NAME) | One line on the problem it solves | Python, Flask |
-| [**Project name**](https://github.com/rinkumsusan/REPO-NAME) | One line on the problem it solves | Python, Keras |
-| [**Project name**](https://github.com/rinkumsusan/REPO-NAME) | One line on the problem it solves | HTML, CSS, JS |
+**Web and Tools**
 
-## 📊 GitHub Stats
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=rinkumsusan&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=rinkumsusan&theme=dark&hide_border=false&layout=compact" alt="Top languages">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rinkumsusan&theme=dark&hide_border=false" alt="GitHub streak">
-</p>
+## Featured Projects
+
+<!-- Add your best 2-4 repositories here, for example:
+- **[Project name](https://github.com/rinkumsusan/repo)**: one line on what it does and the tech used.
+Pinning the same repositories on your profile also works well. -->
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=rinkumsusan&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" width="49%" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rinkumsusan&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" width="49%" />
+
+<img src="https://streak-stats.demolab.com/?user=rinkumsusan&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=rinkumsusan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub trophies" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rinkumsusan&theme=tokyonight&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+
+</div>
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rinkum_Susan_Punnoose-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rinkum-susan-punnoose)
+<!-- Add more, e.g. email, portfolio:
+[![Email](https://img.shields.io/badge/Email-you@example.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com) -->
 
 ---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote">
-</p>
-
-<p align="center"><i>Let's build something great together. ✨</i></p>
+<div align="center"><sub>Always learning, always building.</sub></div>
