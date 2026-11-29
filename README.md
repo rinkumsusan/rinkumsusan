@@ -23,6 +23,8 @@ I'm always excited to learn, collaborate, and turn innovative ideas into impactf
 
 <p align="center">
 <img src="https://github-readme-stats.shion.dev/api?username=rinkumsusan&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" height="165" />
+</p>
+<p align="center">
 <img src="https://streak-stats.demolab.com/?user=rinkumsusan&theme=github_dark&hide_border=true" height="165" />
 </p>
 
